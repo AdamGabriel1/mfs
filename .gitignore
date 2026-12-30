@@ -1,5 +1,5 @@
 # binário compilado
-mfs
+/mfs
 
 # temporários da gravação segura
 .mfs-tmp-*
