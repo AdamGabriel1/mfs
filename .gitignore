@@ -1,0 +1,7 @@
+# binário compilado
+mfs
+
+# temporários da gravação segura
+.mfs-tmp-*
+.mfs-extrair-*
+*.journal
